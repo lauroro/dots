@@ -121,7 +121,9 @@ font_family = "Iosevka Nerd Font"
 builtin = "Catppuccin"
 community_palette = "Breeze"
 custom_palette = "base16"
+mode = "dark"
 source = "custom"
+sync_color_scheme = false
 wallpaper_scheme = "vibrant"
 
     [theme.templates]
@@ -129,6 +131,9 @@ wallpaper_scheme = "vibrant"
 
 [wallpaper]
 fill_color = "surface_container"
+
+    [wallpaper.default]
+    path = "surface_container"
 
 [widget.clock]
 format = "{:L%a %d %b, %R}"
