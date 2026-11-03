@@ -1,18 +1,28 @@
 [bar.default]
 center = [ "media" ]
-end = [ "tray", "notifications", "clipboard", "bluetooth", "volume", "brightness", "clock" ]
+end = [
+    "tray",
+    "gohan",
+    "notifications",
+    "clipboard",
+    "bluetooth",
+    "volume",
+    "brightness",
+    "privacy",
+    "screenshot",
+    "clock"
+]
 margin_edge = 0
 margin_ends = 0
 padding = 12
 radius = 0
 shadow = false
 start = [ "workspaces" ]
-thickness = 30
 widget_spacing = 18
 
     [[bar.default.capsule_group]]
     border = ""
-    fill = "surface_variant"
+    fill = "surface_container"
     id = "g1"
     members = [ "workspaces", "wallpaper" ]
     opacity = 1.0
@@ -37,10 +47,13 @@ pre_action_fade_seconds = 5
     enabled = true
     timeout = 310.0
 
+[lockscreen]
+transition = [ "zoom" ]
+
 [lockscreen_widgets]
-enabled = false
+enabled = true
 schema_version = 2
-widget_order = [ "lockscreen-login-box@DP-2" ]
+widget_order = [ "lockscreen-login-box@DP-2", "lockscreen-widget-0000000000000001" ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
@@ -48,21 +61,43 @@ widget_order = [ "lockscreen-login-box@DP-2" ]
     visible = true
 
     [lockscreen_widgets.widget."lockscreen-login-box@DP-2"]
-    box_height = 70.0
-    box_width = 400.0
+    box_height = 196.0
+    box_width = 720.0
     cx = 1280.0
-    cy = 1321.0
+    cy = 1296.0
     output = "DP-2"
+    placement_height = 1440.0
+    placement_width = 2560.0
     rotation = 0.0
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DP-2".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
+        center_password_text = false
         input_opacity = 1.0
         input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
         show_login_button = true
+        show_media = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+    box_height = 208.0
+    box_width = 480.0
+    cx = 1280.0
+    cy = 704.0
+    output = "DP-2"
+    placement_height = 1440.0
+    placement_width = 2560.0
+    rotation = 0.0
+    type = "clock"
 
 [osd]
 offset_y = 50
@@ -88,18 +123,30 @@ community_palette = "Breeze"
 custom_palette = "base16"
 source = "custom"
 wallpaper_scheme = "vibrant"
-sync_color_scheme = false
 
     [theme.templates]
-    enable_builtin_templates = false
     enable_community_templates = false
 
 [wallpaper]
-fill_color = "surface_variant"
+fill_color = "surface_container"
 
 [widget.clock]
 format = "{:L%a %d %b, %R}"
 
+[widget.gohan]
+glyph = "palette"
+type = "custom_button"
+
+    [widget.gohan.actions]
+    left = "exec gohan list | noctalia dmenu -p \"Palette\" | xargs -r gohan apply"
+
 [widget.media]
 hide_when_no_media = true
 title_scroll = "on_hover"
+
+[widget.privacy]
+hide_inactive = true
+
+[widget.workspaces]
+change_color_on_hover = false
+show_labels = false
