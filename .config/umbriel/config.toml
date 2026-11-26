@@ -133,11 +133,11 @@ shadow = "#0000007f"
 
 # @gohan:start
 [colors.border]
-focused = "#a9b7c2"
-unfocused = "#262b33"
+focused = "#b5bbb3"
+unfocused = "#3a4040"
 
 [colors.overview]
-background_tint = "#303843"
+background_tint = "#4b5251"
 # @gohan:end
 
 

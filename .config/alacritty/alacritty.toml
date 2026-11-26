@@ -24,26 +24,26 @@ cursor = "CellForeground"
 
 # @gohan:start
 [colors.primary]
-background = '0x181a1f'
-foreground = '0xa9b7c2'
+background = '#303436'
+foreground = '#b5bbb3'
 
 [colors.normal]
-black = '0x181a1f'
-red = '0xb06a73'
-green = '0x6fa77a'
-yellow = '0xb0a86a'
-blue = '0x6f8fae'
-magenta = '0x8f7fb0'
-cyan = '0x6fa8a0'
-white = '0xa9b7c2'
+black = '#303436'
+red = '#aa777b'
+green = '#89998b'
+yellow = '#b1a581'
+blue = '#8495a1'
+magenta = '#a18b9d'
+cyan = '#849b98'
+white = '#b5bbb3'
 
 [colors.bright]
-black = '0x4f565e'
-red = '0xb06a73'
-green = '0x6fa77a'
-yellow = '0xb0a86a'
-blue = '0x6f8fae'
-magenta = '0x8f7fb0'
-cyan = '0x6fa8a0'
-white = '0xe0ebf2'
+black = '#7d8581'
+red = '#aa777b'
+green = '#89998b'
+yellow = '#b1a581'
+blue = '#8495a1'
+magenta = '#a18b9d'
+cyan = '#849b98'
+white = '#e1e2d9'
 # @gohan:end

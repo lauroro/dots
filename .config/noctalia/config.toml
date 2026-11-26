@@ -116,7 +116,7 @@ widget_order = [ "lockscreen-login-box@DP-2" ]
     type = "clock"
 
 [notification]
-background_opacity = 0.99999997764825821
+background_opacity = 0.9999999776482582
 
 [osd]
 offset_y = 50
@@ -149,6 +149,7 @@ sync_color_scheme = false
 wallpaper_scheme = "vibrant"
 
     [theme.templates]
+    builtin_ids = [ "luciole" ]
     enable_community_templates = false
 
 [wallpaper]
@@ -181,4 +182,6 @@ hide_inactive = true
 
 [widget.workspaces]
 change_color_on_hover = false
+max_label_chars = 2
+pill_scale = 0.9500000000000001
 show_labels = false

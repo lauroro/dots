@@ -1,14 +1,14 @@
 # @gohan:start
-gtk-color-scheme = "bg_color:#181a1f
-color0:#181a1f
-text_color:#a9b7c2
-selected_bg_color:#303843
-selected_fg_color:#a9b7c2
-tooltip_bg_color:#181a1f
-tooltip_fg_color:#a9b7c2
-titlebar_bg_color:#181a1f
-titlebar_fg_color:#a9b7c2
-menu_bg_color:#181a1f
-menu_fg_color:#a9b7c2
-link_color:#303843"
+gtk-color-scheme = "bg_color:#303436
+color0:#303436
+text_color:#b5bbb3
+selected_bg_color:#4b5251
+selected_fg_color:#b5bbb3
+tooltip_bg_color:#303436
+tooltip_fg_color:#b5bbb3
+titlebar_bg_color:#303436
+titlebar_fg_color:#b5bbb3
+menu_bg_color:#303436
+menu_fg_color:#b5bbb3
+link_color:#4b5251"
 # gohan:end
