@@ -20,6 +20,7 @@ padding = 12
 radius = 0
 shadow = false
 start = [ "workspaces" ]
+thickness = 30
 widget_spacing = 18
 
     [[bar.default.capsule_group]]
@@ -66,9 +67,9 @@ pre_action_fade_seconds = 5
 transition = [ "zoom" ]
 
 [lockscreen_widgets]
-enabled = false
+enabled = true
 schema_version = 2
-widget_order = [ "lockscreen-login-box@DP-2" ]
+widget_order = [ "lockscreen-login-box@DP-2", "lockscreen-widget-0000000000000001" ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
@@ -77,9 +78,9 @@ widget_order = [ "lockscreen-login-box@DP-2" ]
 
     [lockscreen_widgets.widget."lockscreen-login-box@DP-2"]
     box_height = 196.0
-    box_width = 810.0
+    box_width = 720.0
     cx = 1280.0
-    cy = 1258.0
+    cy = 1250.0
     output = "DP-2"
     placement_height = 1440.0
     placement_width = 2560.0
@@ -105,15 +106,18 @@ widget_order = [ "lockscreen-login-box@DP-2" ]
         show_weather = true
 
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
-    box_height = 208.0
-    box_width = 480.0
+    box_height = 128.0
+    box_width = 528.0
     cx = 1280.0
-    cy = 704.0
+    cy = 896.0
     output = "DP-2"
     placement_height = 1440.0
     placement_width = 2560.0
     rotation = 0.0
     type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
+        format = "{:L%a %d %b, %R}"
 
 [notification]
 background_opacity = 0.9999999776482582
@@ -123,8 +127,8 @@ offset_y = 50
 position = "bottom_center"
 
 [shell]
-corner_radius_scale = 0.2500000037252903
-font_family = "Iosevka Nerd Font"
+corner_radius_scale = 0.0
+font_family = "Iosevka Nerd Font Mono"
 
     [shell.launcher]
     categories = false

@@ -36,26 +36,26 @@ numlock_toggle = true
 natural_scroll = true
 
 [input.focus]
-follows_mouse = true
+follows_mouse = "always"
 follows_mouse_max_scroll = 0.0
 
 
 [keybinds]
-"Mod+Return" = { action = "spawn:alacritty", repeat = false }
-"Mod+Space" = "spawn:noctalia msg panel-toggle launcher"
-"Mod+Alt+L" = "spawn:noctalia msg session lock"
+"Mod+Return" = { action = "spawn alacritty", repeat = false }
+"Mod+Space" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Mod+Alt+L" = "spawn noctalia msg session lock"
 "Mod+Q" = { action = "window-close", repeat = false }
 "Mod+Escape" = "session-quit"
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
 
-"XF86AudioRaiseVolume" = { action = "spawn:noctalia msg volume-up", allow_when_locked = true }
-"XF86AudioLowerVolume" = { action = "spawn:noctalia msg volume-down", allow_when_locked = true }
-"XF86AudioMute" = { action = "spawn:noctalia msg volume-mute", allow_when_locked = true, repeat = false }
-"XF86AudioPlay" = { action = "spawn:noctalia msg media toggle", allow_when_locked = true, repeat = false }
-"XF86AudioNext" = { action = "spawn:noctalia msg media next", allow_when_locked = true }
-"XF86AudioPrev" = { action = "spawn:noctalia msg media previous", allow_when_locked = true }
-"XF86MonBrightnessUp" = { action = "spawn:noctalia msg brightness-up", allow_when_locked = true }
-"XF86MonBrightnessDown" = { action = "spawn:noctalia msg brightness-down", allow_when_locked = true }
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
+"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
 
 "Mod+Left" = "window-focus-left"
 "Mod+Down" = "window-focus-or-workspace-down"
@@ -78,6 +78,7 @@ follows_mouse_max_scroll = 0.0
 "Mod+F" = { action = "window-toggle-floating", repeat = false }
 "Mod+P" = { action = "window-toggle-pinned", repeat = false }
 "Mod+M" = { action = "window-toggle-maximize", repeat = false }
+"Mod+V" = { action = "layout-toggle-split", repeat = false }
 "Mod+Ctrl+M" = { action = "window-toggle-maximize-to-edges", repeat = false }
 "Mod+C" = { action = "column-center", repeat = false }
 "F11" = { action = "window-toggle-fullscreen", repeat = false }
@@ -88,26 +89,26 @@ follows_mouse_max_scroll = 0.0
 "Mod+WheelUp" = "window-focus-left"
 "Mod+WheelDown" = "window-focus-right"
 "Mod+O" = { action = "overview-toggle", repeat = false }
-"Mod+Tab" = "workspace-set-layout:toggle"
+"Mod+Tab" = "workspace-set-layout toggle scrolling dwindle"
 
-"Mod+1" = "workspace-switch:1"
-"Mod+2" = "workspace-switch:2"
-"Mod+3" = "workspace-switch:3"
-"Mod+4" = "workspace-switch:4"
-"Mod+5" = "workspace-switch:5"
-"Mod+6" = "workspace-switch:6"
-"Mod+7" = "workspace-switch:7"
-"Mod+8" = "workspace-switch:8"
-"Mod+9" = "workspace-switch:9"
-"Mod+Shift+1" = "window-move-to-workspace:1"
-"Mod+Shift+2" = "window-move-to-workspace:2"
-"Mod+Shift+3" = "window-move-to-workspace:3"
-"Mod+Shift+4" = "window-move-to-workspace:4"
-"Mod+Shift+5" = "window-move-to-workspace:5"
-"Mod+Shift+6" = "window-move-to-workspace:6"
-"Mod+Shift+7" = "window-move-to-workspace:7"
-"Mod+Shift+8" = "window-move-to-workspace:8"
-"Mod+Shift+9" = "window-move-to-workspace:9"
+"Mod+1" = "workspace-switch 1"
+"Mod+2" = "workspace-switch 2"
+"Mod+3" = "workspace-switch 3"
+"Mod+4" = "workspace-switch 4"
+"Mod+5" = "workspace-switch 5"
+"Mod+6" = "workspace-switch 6"
+"Mod+7" = "workspace-switch 7"
+"Mod+8" = "workspace-switch 8"
+"Mod+9" = "workspace-switch 9"
+"Mod+Shift+1" = "window-move-to-workspace 1"
+"Mod+Shift+2" = "window-move-to-workspace 2"
+"Mod+Shift+3" = "window-move-to-workspace 3"
+"Mod+Shift+4" = "window-move-to-workspace 4"
+"Mod+Shift+5" = "window-move-to-workspace 5"
+"Mod+Shift+6" = "window-move-to-workspace 6"
+"Mod+Shift+7" = "window-move-to-workspace 7"
+"Mod+Shift+8" = "window-move-to-workspace 8"
+"Mod+Shift+9" = "window-move-to-workspace 9"
 
 "Mod+BracketLeft"  = "window-consume-or-expel-left"
 "Mod+BracketRight" = "window-consume-or-expel-right"
@@ -145,7 +146,7 @@ background_tint = "#4b5251"
 prefer_no_csd = true
 border_width = 1
 outer_border_width = 0
-corner_radius = 4
+corner_radius = 0
 drag_opacity = 0.75
 opaque_fullscreen = true
 
@@ -180,13 +181,6 @@ center_focused = "never"
 [layout.dwindle]
 preserve_split = false
 new_toward_cursor = false
-
-[layout.master]
-position = "left"
-default_width_fraction = 0.55
-new_on_top = false
-new_becomes_master = false
-
 
 [events]
 lid_close = "noctalia msg session lock-and-suspend"
@@ -235,19 +229,6 @@ default_pinned = true
 # [[window_rule]]
 # match.app_id = "^spotify$"
 # default_scratchpad = "music"
-
-# Give scratchpad windows their own border colors.
-# [[window_rule]]
-# match.is_scratchpad = true
-# border_color_focused = "#E5C07BFF"
-# border_color_unfocused = "#5C4A2AFF"
-
-# Leave an application that draws its own corners and shadow undecorated.
-# [[window_rule]]
-# match.app_id = "^org[.]gnome[.]TextEditor$"
-# border_width = 0
-# corner_radius = 0
-# shadow = false
 
 # ==============================================================================
 # Layer rules
